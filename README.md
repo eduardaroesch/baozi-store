@@ -1,6 +1,6 @@
 # API REST Baozi Store
 
-Este projeto é uma API REST desenvolvida para a disciplina Desenvolvimento Web Back-End do Uninter. Ela permite cadastrar, listar, consultar por ID e excluir clientes, produtos e pedidos de uma loja fictícia de pão chinês.
+Este projeto é uma API REST desenvolvida para a disciplina Desenvolvimento Web Back-End de ADS. Ela permite cadastrar, listar, consultar por ID e excluir clientes, produtos e pedidos de uma loja fictícia de pão chinês.
 
 ## Tecnologias
 
